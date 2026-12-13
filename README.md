@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi, I'm Harsh Roy 👋
 
-<!--
-**HarshRy2023/harshRy2023** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+💻 Interested in Programming and Technology.
+🌱 Currently learning new skills and technologies.
+🚀 Exploring development and building projects.
+🤝 Always open to learning and collaboration.
+🛠️ Skills
+Programming
+Web Development
+Problem Solving
+Git & GitHub
+📫 Connect With Me
+GitHub: Harsh Roy
+Email: roy.ha024@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
