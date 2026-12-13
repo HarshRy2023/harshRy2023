@@ -1,24 +1,37 @@
-👋 Hello, I'm Harsh Roy!
-💻 Developer | Tech Enthusiast | Learner
 
-Welcome to my GitHub profile! I'm passionate about technology, coding, and exploring new things.
+<h1 align="center">Hi 👋, I'm Harsh Roy</h1>
 
-🚀 About Me
-🌱 Currently learning new technologies.
-💡 Interested in programming and software development.
-🔭 Exploring new ideas and working on projects.
-🤝 Always ready to learn and collaborate.
-🛠️ Skills & Technologies
-Languages: Python, Java, C, JavaScript
-Web: HTML, CSS
-Tools: Git, GitHub, VS Code
-📊 GitHub Activity
+<h3 align="center">Developer | Tech Enthusiast | Learner</h3>
 
-!GitHub Stats
+<p align="center">
+  Welcome to my GitHub profile! 
+  Passionate about coding, technology and learning new things.
+</p>
 
-📫 Connect With Me
-GitHub: Harsh Roy
-Email: your-email@example.com
-⭐ Thanks for Visiting!
+---
 
-Keep Learning. Keep Building. Keep Growing. 🚀
+### 🚀 About Me
+
+- 🌱 Currently learning new technologies.
+- 💻 Interested in software development.
+- 💡 Exploring new ideas and projects.
+- 🤝 Always open to learning and collaboration.
+
+### 🛠️ Skills & Technologies
+
+- **Languages:** Python, Java, C, JavaScript
+- **Web:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+
+### 📫 Connect With Me
+
+- **GitHub:** [Harsh Roy](https://github.com/harshry2023)
+- **Email:** roy.ha024@gmail.com
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+  <br>
+  Keep Learning. Keep Building. Keep Growing. 🚀
+</p>
